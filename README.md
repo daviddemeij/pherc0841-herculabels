@@ -2,6 +2,10 @@
 
 [Download the contribution](https://github.com/daviddemeij/pherc0841-herculabels/releases/download/v1/PHerc0841.zip) · [Per-letter checks](https://github.com/daviddemeij/pherc0841-herculabels/blob/main/checks.csv)
 
+[![Six passages of PHerc. 0841 with ensemble ink on CT, hand traces and preliminary Greek readings](PHerc0841-selected-passages.jpg)](https://raw.githubusercontent.com/daviddemeij/pherc0841-herculabels/main/PHerc0841-selected-passages.jpg)
+
+*59 of the 251 submitted labels across six passages. Canvas numbers match the archive. Orange traces and underdots mark uncertain readings.*
+
 David de Meij confirmed permission from all contributors for this HercuLabels submission. Preserve per-sign credit. NOASSERTION makes no additional licence grant.
 
 [Community viewer](https://pherc0841.daviddemeij.chatgpt.site/) at revision 1798579086379, 29 December 2026 21:18:06 UTC. All 251 active labels, one deletion excluded. No comments included. Display names follow the site, with Daviddemeij expanded to David de Meij.
